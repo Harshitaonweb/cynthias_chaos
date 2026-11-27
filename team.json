@@ -1,0 +1,30 @@
+{
+  "team_name": "Cynthia's Chaos (40/40)",
+  "lead_order_note": "Keep Slaking in slot 0 (lead).",
+  "pokemon": [
+    {
+      "species": "slaking",
+      "moves": ["strength", "earthquake", "ice-punch", "thunder-punch"]
+    },
+    {
+      "species": "weavile",
+      "moves": ["ice-punch", "night-slash", "brick-break", "aerial-ace"]
+    },
+    {
+      "species": "alakazam",
+      "moves": ["psychic", "energy-ball", "shadow-ball", "focus-blast"]
+    },
+    {
+      "species": "miltank",
+      "moves": ["strength", "earthquake", "ice-punch", "thunder-punch"]
+    },
+    {
+      "species": "ralts",
+      "moves": ["psychic", "thunderbolt", "shadow-ball", "magical-leaf"]
+    },
+    {
+      "species": "pichu",
+      "moves": ["thunderbolt", "iron-tail", "shock-wave", "charge-beam"]
+    }
+  ]
+}
