@@ -8,7 +8,7 @@ Our submission for the **Cynthia's Gauntlet** hackathon ([https://cynthias-gaunt
 | --- | --- |
 | `Harshita Raj` | `25f2006409@ds.study.iitm.ac.in` |
 | `Amulya Srivastava` | `25f3005397@ds.study.iitm.ac.in` |
-| `Akash Kumar Singh` | `25f3000499@ds.study.iitm.ac.in` |
+| `Aakash Kumar Singh` | `25f3000499@ds.study.iitm.ac.in` |
 | `Mohammad Irfan` | `25f3004182@ds.study.iitm.ac.in` |
 
 ## Our Team (`team.json`)
