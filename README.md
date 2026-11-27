@@ -6,8 +6,10 @@ Our submission for the **Cynthia's Gauntlet** hackathon ([https://cynthias-gaunt
 
 | Name | Student Email ID |
 | --- | --- |
-| `<Your Name>` | `<your.email@student-domain.edu>` |
-| `<Teammate Name>` | `<teammate.email@student-domain.edu>` |
+| `<Harshita Raj` | `25f2006409@ds.study.iitm.ac.in` |
+| `Amulya Srivastav` | `25f3` |
+| `Akash Kumar Singh` | `25f3` |
+| `Mohammad Irfan` | `25f3` |
 
 ## Our Team (`team.json`)
 
