@@ -10,7 +10,7 @@
 [![Policy](https://img.shields.io/badge/Battle%20Policy-Baseline-ff8da1?style=for-the-badge)](https://cynthias-gauntlet.onrender.com/)
 [![Format](https://img.shields.io/badge/Submission-team.json-ffd1dc?style=for-the-badge)](./team.json)
 
-*Our official team submission for the **Cynthia's Gauntlet** hackathon — built around a team-only `team.json` setup using the simulator's baseline battle policy.*
+*Our official team submission for the **Cynthia's Gauntlet** hackathon - built around a team-only `team.json` setup using the simulator's baseline battle policy.*
 
 </div>
 
