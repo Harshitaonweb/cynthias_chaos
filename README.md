@@ -1,1 +1,4 @@
-# cynthias_chaos
+Cynthia's ChaosOur submission for the Cynthia's Gauntlet hackathon (https://cynthias-gauntlet.onrender.com/). We went with a team-only setup (team.json) using the simulator's baseline battle policy.Team MembersNameStudent Email ID<Your Name><your.email@student-domain.edu><Teammate Name><teammate.email@student-domain.edu>Our Team (team.json)Slaking: strength, earthquake, ice-punch, thunder-punchWeavile: ice-punch, night-slash, brick-break, aerial-aceAlakazam: psychic, energy-ball, shadow-ball, focus-blastMiltank: strength, earthquake, ice-punch, thunder-punchRalts: psychic, thunderbolt, shadow-ball, magical-leafPichu: thunderbolt, iron-tail, shock-wave, charge-beamHow to Run Our SolutionClone the repogit clone <your-repo-url>
+cd <your-repo-folder>
+Check team.json format (optional)python3 -c "import json; d = json.load(open('team.json')); assert len(d) == 6 and all(len(x['moves']) == 4 for x in d); print('Looks good!')"
+Run in the simulatorGo to https://cynthias-gauntlet.onrender.com/.Set up our 6 Pokémon and moves from team.json and run the battle using the default baseline policy.
